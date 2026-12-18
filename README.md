@@ -1,1 +1,1 @@
-### Homepage hosted [here](https://onetincan.foo)
+### Homepage hosted [here](https://onetincan.me)

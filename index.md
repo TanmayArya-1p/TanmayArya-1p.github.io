@@ -60,7 +60,7 @@ I'm also a member of [SDSLabs](https://sdslabs.co).
 ## Contact Me
 
 You can find me on [GitHub](https://github.com/TanmayArya-1p) and [LinkedIn](https://www.linkedin.com/in/tanmay-arya/).
-You can also reach out to me by email at [tanmay[at]onetincan[dot]foo](mailto:tanmay@onetincan.foo) or [tanmayarya2018[at]gmail[dot]com](mailto:tanmayarya2018@gmail.com) *(Primary)*
+You can also reach out to me by email at [tanmay[at]onetincan[dot]foo](mailto:tanmay@onetincan.me) or [tanmayarya2018[at]gmail[dot]com](mailto:tanmayarya2018@gmail.com) *(Primary)*
 
 If all else fails then you can contact me on [Signal](https://signal.me/#eu/1pWMAtPH8gFirUgWn5QQu57NNG9zHFdoGmKZ6cX952v9Tp2EaOpMU7TJAC4huU-Y)
 
@@ -92,13 +92,13 @@ Here is a list of my completed and ongoing contributions to open source projects
 
 ## Hosted Services You Might Find Useful
 
-- [iitr-ics](https://onetincan.foo/iitr-ics) - Parse out and host an ICal file for the IIT Roorkee Timetable.
-- [CPSched API](https://onetincan.foo/CPsched) - An API && Android App && ICal to fetch upcoming CP contests from various platforms.
+- [iitr-ics](https://onetincan.me/iitr-ics) - Parse out and host an ICal file for the IIT Roorkee Timetable.
+- [CPSched API](https://onetincan.me/CPsched) - An API && Android App && ICal to fetch upcoming CP contests from various platforms.
 
 **PS: Kittens will die if you abuse these services.**
 
 
-#### Talks I have given can be found [here](https://onetincan.foo/talks/).
+#### Talks I have given can be found [here](https://onetincan.me/talks/).
 
 ## A reward for scrolling this far!
 Thank you for taking the time to acknowledge my existence. I hope you found something interesting on this page.
