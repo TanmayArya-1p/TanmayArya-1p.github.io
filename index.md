@@ -25,7 +25,7 @@ layout: page
     height: 150vh;
     object-fit: cover;
     z-index: -1;
-    opacity: 0.06;          
+    opacity: 0.08;          
     pointer-events: none; 
   }
 
@@ -49,24 +49,26 @@ footer, header {
 ## About Me
 
 My interests keep changing, but I have a soft spot for Systems Programming and DevOps.
-I like to learn about how computers work, and I enjoy tinkering with software.
+I like to learn about how computers work, and I enjoy crafting good software.
 
-I primarily code in <span style="color: #CE412B;">**Rust**</span>, <span style="color: #00599C;">**C++**</span>, <span style="color: #00ADD8;">**Golang**</span>, and <span style="color: #3776AB;">**Python**</span>.
+I primarily like programming in <span style="color: #00599C;">**C++**</span>, <span style="color: #CE412B;">**Rust**</span>, <span style="color: #00ADD8;">**Golang**</span>, and <span style="color: #3776AB;">**Python**</span>.
 
-I'm also a member of [SDSLabs](https://sdslabs.co).
+I also build and maintain [VortexDB](https://github.com/sdslabs/VortexDB) at [SDSLabs](https://sdslabs.co).
+
+I'm an avid homelabber and I like to own the things I use.
 
 *BTW the background of this page is a [smoke simulation I wrote.](https://github.com/TanmayArya-1p/fluidsim-cpp)*
 
 ## Contact Me
 
-You can find me on [GitHub](https://github.com/TanmayArya-1p) and [LinkedIn](https://www.linkedin.com/in/tanmay-arya/).
+You can find me on [GitHub](https://github.com/TanmayArya-1p).
 You can also reach out to me by email at [tanmay[at]onetincan[dot]foo](mailto:tanmay@onetincan.me) or [tanmayarya2018[at]gmail[dot]com](mailto:tanmayarya2018@gmail.com) *(Primary)*
 
 If all else fails then you can contact me on [Signal](https://signal.me/#eu/1pWMAtPH8gFirUgWn5QQu57NNG9zHFdoGmKZ6cX952v9Tp2EaOpMU7TJAC4huU-Y)
 
-## Open Source Contributions
+## Open Source Work
 
-I like to contribute to open source projects, mostly through small fixes but I ***try*** on bigger ones as well.
+I like to contribute to open source projects, mostly through small fixes but I occasianally ***try*** on bigger ones as well.
 
 Here is a list of my completed and ongoing contributions to open source projects:
 
@@ -90,6 +92,9 @@ Here is a list of my completed and ongoing contributions to open source projects
 
 - [cargo clean: do not error if explicitly specified target-dir does not exist](https://github.com/rust-lang/cargo/pull/16934)
 
+**Currently taking a break from open source contributions because of the onslaught of AI generated code.**
+
+
 ## Hosted Services You Might Find Useful
 
 - [iitr-ics](https://onetincan.me/iitr-ics) - Parse out and host an ICal file for the IIT Roorkee Timetable.
@@ -98,7 +103,8 @@ Here is a list of my completed and ongoing contributions to open source projects
 **PS: Kittens will die if you abuse these services.**
 
 
-#### Talks I have given can be found [here](https://onetincan.me/talks/).
+### Talks I have given can be found [here](https://onetincan.me/talks/).
+
 
 ## A reward for scrolling this far!
 Thank you for taking the time to acknowledge my existence. I hope you found something interesting on this page.
