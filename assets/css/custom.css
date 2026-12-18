@@ -1,0 +1,51 @@
+/* ---------------------------------------------------------------------------
+ * Custom web font: AnnotationM NFM (AnnotationM Nerd Font Mono) by Qwerasd.
+ * SIL Open Font License 1.1 — see /assets/fonts/OFL.txt
+ *
+ * Applied to the main content areas only (home page, posts, archives,
+ * categories, tags). The sidebar / side tabs, the right panel, the topbar
+ * and the footer keep the theme's default font.
+ * ------------------------------------------------------------------------- */
+
+@font-face {
+  font-family: 'AnnotationM NFM';
+  src: url('/assets/fonts/AnnotationMNFM-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'AnnotationM NFM';
+  src: url('/assets/fonts/AnnotationMNFM-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'AnnotationM NFM';
+  src: url('/assets/fonts/AnnotationMNFM-Italic.woff2') format('woff2');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'AnnotationM NFM';
+  src: url('/assets/fonts/AnnotationMNFM-BoldItalic.woff2') format('woff2');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Scoped to <main> so the sidebar and other chrome stay untouched. */
+main,
+main h1,
+main h2,
+main h3,
+main h4,
+main h5,
+main h6 {
+  font-family: 'AnnotationM NFM', 'Source Sans Pro', 'Microsoft Yahei', sans-serif;
+}
