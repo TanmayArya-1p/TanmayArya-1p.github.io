@@ -49,3 +49,17 @@ main h5,
 main h6 {
   font-family: 'AnnotationM NFM', 'Source Sans Pro', 'Microsoft Yahei', sans-serif;
 }
+
+/* ---------------------------------------------------------------------------
+ * Headings: the Chirpy theme renders h1-h5 at font-weight 400, which reads
+ * like flat body text. Bump section headings to bold for scannability.
+ * (The 700 face of AnnotationM NFM is already declared above.)
+ * ------------------------------------------------------------------------- */
+main h1,
+main h2,
+main h3,
+main h4,
+main h5,
+main h6 {
+  font-weight: 700;
+}
