@@ -3,7 +3,7 @@ title: "OverTheWire Bandit Writeups"
 date: 2025-05-22
 categories: [Writeups]
 tags: [bandit, overthewire, linux, security, ctf]
-description: Walkthrough of the OverTheWire Bandit wargame, levels 0 through 20.
+description: 
 toc: true
 ---
 
@@ -200,4 +200,3 @@ This prevents bash from loading. Now cat readme to get the password for the next
 CD into /etc/bandit_pass and run the following command
 
 `~/bandit20-do cat bandit20` to get the password for the next stage.
-

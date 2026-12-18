@@ -3,7 +3,7 @@ title: "git-exercises Writeups"
 date: 2025-05-22
 categories: [Writeups]
 tags: [git, exercises, version-control]
-description: Solutions to the Git Exercises from gitexercises.fracz.com.
+description: 
 toc: true
 media_subpath: /assets/img/git-exercises
 ---
@@ -249,9 +249,3 @@ To accept the fix for the merge conflict run `git add file.txt`
 Then finally run `git rebase --continue` to finish rebasing
 
 To verify and move on to the next stage run `git verify`
-
-
-
-
-
-
