@@ -57,7 +57,7 @@ I also build and maintain [VortexDB](https://github.com/sdslabs/VortexDB) at [SD
 
 I'm an avid homelabber and I like to own the things I use.
 
-*BTW the background of this page is a [smoke simulation I wrote.](https://github.com/TanmayArya-1p/fluidsim-cpp)*
+***BTW the background of this page is a [smoke simulation I wrote.](https://github.com/TanmayArya-1p/fluidsim-cpp)***
 
 ## Contact Me
 
